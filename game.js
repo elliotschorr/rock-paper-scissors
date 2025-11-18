@@ -56,6 +56,8 @@ function playGame(){
     for(let num = 0; num < 5; num++){
         let humanSelection = getHumanChoice();
         let computerSelection = getComputerChoice();
+        console.log("You: " + humanSelection);
+        console.log("Computer: " + computerSelection);
         playRound(humanSelection, computerSelection);
     }
     console.log("Final score: ");
