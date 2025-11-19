@@ -21,34 +21,34 @@ let computerScore = 0;
 
     function playRound(humanChoice, computerChoice){
     if (humanChoice == computerChoice){
-        console.log("Draw! Try again.");
+        alert("Draw! Try again.");
         }
     else if (humanChoice == "rock" && computerChoice == "paper"){
-        console.log("You lose! Paper beats rock.");
+        alert("You lose! Paper beats rock.");
         computerScore++;
     }
     else if (humanChoice == "paper" && computerChoice == "rock"){
-        console.log("You win! Paper beats rock.");
+        alert("You win! Paper beats rock.");
         humanScore++;
     }
     else if (humanChoice == "scissors" && computerChoice == "rock"){
-        console.log("You lose! Rock beats scissors.");
+        alert("You lose! Rock beats scissors.");
         computerScore++;
     }
     else if (humanChoice == "rock" && computerChoice == "scissors"){
-        console.log("You win! Rock beats scissors.");
+        alert("You win! Rock beats scissors.");
         humanScore++;
     }
     else if (humanChoice == "scissors" && computerChoice == "paper"){
-        console.log("You win! Scissors beats paper.");
+        alert("You win! Scissors beats paper.");
         humanScore++;        
     }
     else if (humanChoice == "paper" && computerChoice == "scissors"){
-        console.log("You lose! Scissors beats paper.");
+        alert("You lose! Scissors beats paper.");
         computerScore++;
     }
     else {
-        console.log("Bad input, try again.");
+        alert("Bad input, try again.");
     }
 }
 
@@ -56,21 +56,18 @@ function playGame(){
     for(let num = 0; num < 5; num++){
         let humanSelection = getHumanChoice();
         let computerSelection = getComputerChoice();
-        console.log("You: " + humanSelection);
-        console.log("Computer: " + computerSelection);
+        alert("You: " + humanSelection + "    \nComputer: " + computerSelection);
         playRound(humanSelection, computerSelection);
     }
-    console.log("Final score: ");
-    console.log("You: " + humanScore)
-    console.log("Computer: " + computerScore)
+    alert("Final score: \nYou: " + humanScore + "  \nComputer: " + computerScore)
     if (humanScore > computerScore){
-        console.log("You win the game!")
+        alert("You win the game!")
     }
     else if (humanScore < computerScore){
-        console.log("You lose! Try again.");
+        alert("You lose! Try again.");
     }
     else {
-        console.log("It's a tie! Try again.");
+        alert("It's a tie! Try again.");
     }
 }
 
